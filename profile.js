@@ -16,7 +16,8 @@ console.log(`i have done ${sessionsDone} session.`);
 
 //changing the variable
 
-console.log(sessionsDone + 1 );
+sessionsDone = sessionsDone + 1;
+console.log(sessionsDone);
  
 //typeof
 
